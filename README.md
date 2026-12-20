@@ -26,7 +26,21 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+   printf("Integer literal: %d, Size: %zu bytes\n", 10, sizeof(10));
+   printf("Float literal: %f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+   printf("Character literal: %c, Size: %zu bytes\n", 'A', sizeof('A'));
+   printf("String literal: %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+   return 0;
+}
 # Output:
+Integer literal: 10, Size: 4 bytes
+Float literal: 3.140000, Size: 4 bytes
+Character literal: A, Size: 4 bytes
+String literal: Hello C, Size: 8 bytes
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +71,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+    printf("Value of PI = %.5f\n", PI);
+    printf("Value of DAYS = %d\n", DAYS);
+   return 0;
+}
 # Output:
+Value of PI = 3.14159
+Value of DAYS = 7
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -120,7 +148,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    int num = 10;
+    float f = 3.14f;
+    double d = 25.6789;
+    char ch = 'A';
+    printf("Integer value = %d\n", num);
+    printf("Float value = %f\n", f);
+    printf("Double value = %lf\n", d);
+    printf("Character value = %c\n", ch);
+    return 0;
+}
 # Output:
+Integer value = 10
+Float value = 3.140000
+Double value = 25.678900
+Character value = A
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +212,35 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+    (ch >= '0' && ch <= '9') ?
+        printf("Digit") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' ||
+          ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U') ?
+            printf("Vowel") : printf("Consonant")) :
+        printf("Special Symbol");
+    return 0;
+}
 # Output:
+Enter a character: A
+Vowel
+
+Enter a character: b
+Consonant
+
+Enter a character: 7
+Digit
+
+Enter a character: @
+Special Symbol
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
